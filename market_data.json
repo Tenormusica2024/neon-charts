@@ -1,7 +1,7 @@
 {
   "SPY": {
-    "current": 728.16,
-    "change": -1.49,
+    "current": 728.08,
+    "change": -1.5,
     "historical": [
       {
         "time": "2026-10-23",
@@ -121,14 +121,14 @@
       },
       {
         "time": "2026-12-04",
-        "value": 728.16
+        "value": 728.080017
       }
     ],
-    "last_updated": "2026-12-04T22:07:13.595Z"
+    "last_updated": "2026-12-05T21:58:40.425Z"
   },
   "FANG": {
-    "current": 70.92,
-    "change": -2.57,
+    "current": 70.5,
+    "change": -3.15,
     "historical": [
       {
         "time": "2026-10-23",
@@ -248,25 +248,21 @@
       },
       {
         "time": "2026-12-04",
-        "value": 70.92
+        "value": 70.5
       }
     ],
-    "last_updated": "2026-12-04T22:07:13.871Z"
+    "last_updated": "2026-12-05T21:58:40.643Z"
   },
   "BTC": {
-    "current": 48354,
-    "change": -9.93,
+    "current": 43577,
+    "change": -9.12,
     "historical": [],
-    "last_updated": "2026-12-04T22:07:14.135Z"
+    "last_updated": "2026-12-05T21:58:40.866Z"
   },
   "USDJPY": {
-    "current": 160.65,
-    "change": -0.02,
+    "current": 160.7,
+    "change": 0,
     "historical": [
-      {
-        "time": "2026-11-06",
-        "value": 158.50027
-      },
       {
         "time": "2026-11-07",
         "value": 158.48164
@@ -381,19 +377,19 @@
       },
       {
         "time": "2026-12-05",
-        "value": 160.65085
+        "value": 160.69414
+      },
+      {
+        "time": "2026-12-06",
+        "value": 160.69701
       }
     ],
-    "last_updated": "2026-12-04T22:07:14.395Z"
+    "last_updated": "2026-12-05T21:58:41.082Z"
   },
   "GOLD": {
-    "current": 3790.49,
-    "change": 0.17,
+    "current": 3790.52,
+    "change": 0,
     "historical": [
-      {
-        "time": "2026-11-06",
-        "value": 4063.32727
-      },
       {
         "time": "2026-11-07",
         "value": 4066.03658
@@ -508,14 +504,18 @@
       },
       {
         "time": "2026-12-05",
-        "value": 3790.49196
+        "value": 3790.51892
+      },
+      {
+        "time": "2026-12-06",
+        "value": 3790.52484
       }
     ],
-    "last_updated": "2026-12-04T22:07:14.662Z"
+    "last_updated": "2026-12-05T21:58:41.315Z"
   },
   "QQQ": {
-    "current": 654.57,
-    "change": -2.62,
+    "current": 654.41,
+    "change": -2.64,
     "historical": [
       {
         "time": "2026-10-23",
@@ -635,9 +635,9 @@
       },
       {
         "time": "2026-12-04",
-        "value": 654.57
+        "value": 654.40997
       }
     ],
-    "last_updated": "2026-12-04T22:07:14.941Z"
+    "last_updated": "2026-12-05T21:58:41.542Z"
   }
 }
