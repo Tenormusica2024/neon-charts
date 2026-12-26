@@ -124,7 +124,7 @@
         "value": 740.22998
       }
     ],
-    "last_updated": "2026-12-25T20:02:19.013Z"
+    "last_updated": "2026-12-26T19:01:02.894Z"
   },
   "FANG": {
     "current": 77.88,
@@ -251,17 +251,17 @@
         "value": 77.88
       }
     ],
-    "last_updated": "2026-12-25T20:02:19.274Z"
+    "last_updated": "2026-12-26T19:01:03.151Z"
   },
   "BTC": {
-    "current": 49436,
-    "change": 2.44,
+    "current": 49586,
+    "change": 0.26,
     "historical": [],
-    "last_updated": "2026-12-25T20:02:19.529Z"
+    "last_updated": "2026-12-26T19:01:03.486Z"
   },
   "USDJPY": {
-    "current": 161.92,
-    "change": 0.01,
+    "current": 162.04,
+    "change": 0.09,
     "historical": [
       {
         "time": "2026-11-27",
@@ -381,14 +381,14 @@
       },
       {
         "time": "2026-12-26",
-        "value": 161.92118
+        "value": 162.04322
       }
     ],
-    "last_updated": "2026-12-25T20:02:19.796Z"
+    "last_updated": "2026-12-26T19:01:03.746Z"
   },
   "GOLD": {
-    "current": 3639.73,
-    "change": 0,
+    "current": 3639.79,
+    "change": 0.01,
     "historical": [
       {
         "time": "2026-11-19",
@@ -508,10 +508,10 @@
       },
       {
         "time": "2026-12-26",
-        "value": 3639.72522
+        "value": 3639.78651
       }
     ],
-    "last_updated": "2026-12-25T20:02:20.049Z"
+    "last_updated": "2026-12-26T19:01:04.010Z"
   },
   "QQQ": {
     "current": 680.84,
@@ -638,6 +638,6 @@
         "value": 680.84003
       }
     ],
-    "last_updated": "2026-12-25T20:02:20.310Z"
+    "last_updated": "2026-12-26T19:01:04.261Z"
   }
 }
